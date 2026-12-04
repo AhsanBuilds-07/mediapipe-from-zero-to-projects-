@@ -80,9 +80,3 @@ Press `Q` to close the webcam.
 - Drawing hand landmarks using OpenCV
 - Understanding real-time video processing
 
-## Future Improvements
-
-- Hand gesture recognition
-- Finger movement tracking
-- Virtual mouse control
-- Virtual drawing application
